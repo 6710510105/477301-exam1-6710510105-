@@ -158,6 +158,33 @@ img {
     gap: 18px;
 }
 
+.feature-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    padding: 22px 0 8px;
+}
+
+.feature-box {
+    background: linear-gradient(135deg, #fff5ea, #fffdfb);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.feature-box strong {
+    color: var(--primary-dark);
+    font-size: 1.02rem;
+}
+
+.feature-box span {
+    color: var(--muted);
+    font-size: 0.96rem;
+}
+
 .card {
     background: var(--card);
     border: 1px solid var(--border);
