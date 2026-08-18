@@ -121,36 +121,46 @@
         </section>
 
         <section id="contact" class="container">
-            <div class="card contact-card">
-                <h2>Contact Us</h2>
-                <form action="submit_form.php" method="post">
-                    <fieldset>
-                        <legend>Contact Information</legend>
+            <div class="contact-layout">
+                <div class="card contact-info">
+                    <h2>Visit Us</h2>
+                    <p><strong>Location:</strong> 24 Coffee Lane, Bangkok</p>
+                    <p><strong>Phone:</strong> 081-234-5678</p>
+                    <p><strong>Email:</strong> hello@thebiscafe.com</p>
+                    <p>We welcome walk-ins, small meetings, and cozy coffee dates throughout the week.</p>
+                </div>
 
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="name" required maxlength="50"><br><br>
+                <div class="card contact-card">
+                    <h2>Contact Us</h2>
+                    <form action="submit_form.php" method="post">
+                        <fieldset>
+                            <legend>Contact Information</legend>
 
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" required pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$" title="Please enter a valid email address."><br><br>
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required maxlength="50" placeholder="Your name"><br><br>
 
-                        <label for="date">Date:</label>
-                        <input type="date" id="date" name="date" required><br><br>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$" title="Please enter a valid email address." placeholder="you@example.com"><br><br>
 
-                        <label for="time">Time:</label>
-                        <input type="time" id="time" name="time" required><br><br>
+                            <label for="date">Date:</label>
+                            <input type="date" id="date" name="date" required><br><br>
 
-                        <label for="phone">Phone:</label>
-                        <input type="tel" id="phone" name="phone" required pattern="0[689][0-9]{8}" title="Thai mobile number, 10 digits starting with 06, 08, or 09"><br><br>
+                            <label for="time">Time:</label>
+                            <input type="time" id="time" name="time" required><br><br>
 
-                        <label for="message">Message:</label><br>
-                        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                            <label for="phone">Phone:</label>
+                            <input type="tel" id="phone" name="phone" required pattern="0[689][0-9]{8}" title="Thai mobile number, 10 digits starting with 06, 08, or 09" placeholder="08xxxxxxxx"><br><br>
 
-                        <div class="form-actions">
-                            <input type="submit" value="Submit">
-                            <input type="reset" value="Cancel">
-                        </div>
-                    </fieldset>
-                </form>
+                            <label for="message">Message:</label><br>
+                            <textarea id="message" name="message" rows="4" cols="50" required placeholder="Tell us how we can help..."></textarea><br><br>
+
+                            <div class="form-actions">
+                                <input type="submit" value="Submit">
+                                <input type="reset" value="Cancel">
+                            </div>
+                        </fieldset>
+                    </form>
+                </div>
             </div>
         </section>
     </main>

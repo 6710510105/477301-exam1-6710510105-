@@ -259,8 +259,21 @@ tr:hover td {
     background: #f9f4f1;
 }
 
-.contact-card {
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.4fr;
+    gap: 20px;
     margin: 24px auto 40px;
+}
+
+.contact-card,
+.contact-info {
+    margin: 0;
+}
+
+.contact-info p {
+    color: var(--muted);
+    margin: 10px 0;
 }
 
 fieldset {
